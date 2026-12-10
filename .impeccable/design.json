@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T10:13:01.090Z",
+  "title": "Design System: 声迹实验室",
+  "extensions": {
+    "colorMeta": {
+      "deep-ink": {
+        "role": "primary",
+        "displayName": "Deep Field Ink",
+        "canonical": "#102b3f",
+        "tonalRamp": ["oklch(15% 0.050 243.4)", "oklch(25% 0.050 243.4)", "oklch(35% 0.050 243.4)", "oklch(45% 0.050 243.4)", "oklch(55% 0.050 243.4)", "oklch(65% 0.050 243.4)", "oklch(75% 0.050 243.4)", "oklch(95% 0.050 243.4)"]
+      },
+      "signal-yellow": {
+        "role": "secondary",
+        "displayName": "Signal Yellow",
+        "canonical": "#d8ff2f",
+        "tonalRamp": ["oklch(15% 0.214 120.6)", "oklch(25% 0.214 120.6)", "oklch(35% 0.214 120.6)", "oklch(45% 0.214 120.6)", "oklch(55% 0.214 120.6)", "oklch(65% 0.214 120.6)", "oklch(75% 0.214 120.6)", "oklch(95% 0.214 120.6)"]
+      },
+      "vermilion": {
+        "role": "tertiary",
+        "displayName": "Vermilion Stamp",
+        "canonical": "#f05d3b",
+        "tonalRamp": ["oklch(15% 0.188 34.4)", "oklch(25% 0.188 34.4)", "oklch(35% 0.188 34.4)", "oklch(45% 0.188 34.4)", "oklch(55% 0.188 34.4)", "oklch(65% 0.188 34.4)", "oklch(75% 0.188 34.4)", "oklch(95% 0.188 34.4)"]
+      },
+      "cool-paper": {
+        "role": "neutral",
+        "displayName": "Cool Survey Paper",
+        "canonical": "#f3f6f4",
+        "tonalRamp": ["oklch(15% 0.004 157.2)", "oklch(25% 0.004 157.2)", "oklch(35% 0.004 157.2)", "oklch(45% 0.004 157.2)", "oklch(55% 0.004 157.2)", "oklch(65% 0.004 157.2)", "oklch(75% 0.004 157.2)", "oklch(95% 0.004 157.2)"]
+      },
+      "bright-paper": {
+        "role": "neutral",
+        "displayName": "Bright Recording Sheet",
+        "canonical": "#fcfdfb",
+        "tonalRamp": ["oklch(15% 0.003 128.5)", "oklch(25% 0.003 128.5)", "oklch(35% 0.003 128.5)", "oklch(45% 0.003 128.5)", "oklch(55% 0.003 128.5)", "oklch(65% 0.003 128.5)", "oklch(75% 0.003 128.5)", "oklch(95% 0.003 128.5)"]
+      },
+      "paper-shadow": {
+        "role": "neutral",
+        "displayName": "Paper Shadow",
+        "canonical": "#e4eae7",
+        "tonalRamp": ["oklch(15% 0.008 164.9)", "oklch(25% 0.008 164.9)", "oklch(35% 0.008 164.9)", "oklch(45% 0.008 164.9)", "oklch(55% 0.008 164.9)", "oklch(65% 0.008 164.9)", "oklch(75% 0.008 164.9)", "oklch(95% 0.008 164.9)"]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "#315165",
+        "tonalRamp": ["oklch(15% 0.050 237.1)", "oklch(25% 0.050 237.1)", "oklch(35% 0.050 237.1)", "oklch(45% 0.050 237.1)", "oklch(55% 0.050 237.1)", "oklch(65% 0.050 237.1)", "oklch(75% 0.050 237.1)", "oklch(95% 0.050 237.1)"]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Survey Rule",
+        "canonical": "#cbd6d1",
+        "tonalRamp": ["oklch(15% 0.014 167.1)", "oklch(25% 0.014 167.1)", "oklch(35% 0.014 167.1)", "oklch(45% 0.014 167.1)", "oklch(55% 0.014 167.1)", "oklch(65% 0.014 167.1)", "oklch(75% 0.014 167.1)", "oklch(95% 0.014 167.1)"]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Survey Rule",
+        "canonical": "#91a49c",
+        "tonalRamp": ["oklch(15% 0.024 168.4)", "oklch(25% 0.024 168.4)", "oklch(35% 0.024 168.4)", "oklch(45% 0.024 168.4)", "oklch(55% 0.024 168.4)", "oklch(65% 0.024 168.4)", "oklch(75% 0.024 168.4)", "oklch(95% 0.024 168.4)"]
+      },
+      "signal-muted": {
+        "role": "neutral",
+        "displayName": "Muted Signal",
+        "canonical": "#9ab817",
+        "tonalRamp": ["oklch(15% 0.171 120.9)", "oklch(25% 0.171 120.9)", "oklch(35% 0.171 120.9)", "oklch(45% 0.171 120.9)", "oklch(55% 0.171 120.9)", "oklch(65% 0.171 120.9)", "oklch(75% 0.171 120.9)", "oklch(95% 0.171 120.9)"]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "Utility White",
+        "canonical": "#ffffff",
+        "tonalRamp": ["oklch(15% 0.000 89.9)", "oklch(25% 0.000 89.9)", "oklch(35% 0.000 89.9)", "oklch(45% 0.000 89.9)", "oklch(55% 0.000 89.9)", "oklch(65% 0.000 89.9)", "oklch(75% 0.000 89.9)", "oklch(95% 0.000 89.9)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Opening statement and visual entry point."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Method and explanatory section headings."
+      },
+      "title": {
+        "displayName": "Section Title",
+        "purpose": "Work-surface section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Instructions and explanatory copy."
+      },
+      "navigation": {
+        "displayName": "Navigation",
+        "purpose": "Top-bar destinations."
+      },
+      "label": {
+        "displayName": "Field Label",
+        "purpose": "Compact specimen IDs, source tags and metadata."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary and secondary button labels."
+      }
+    },
+    "shadows": [
+      {
+        "name": "field-sheet-lift",
+        "value": "8px 9px 0 rgba(16, 43, 63, .11)",
+        "purpose": "Structural offset beneath the complete workspace."
+      }
+    ],
+    "motion": [
+      {
+        "name": "control-transition",
+        "value": ".15s ease",
+        "purpose": "Short color and one-pixel lift response on controls."
+      },
+      {
+        "name": "processing-mark",
+        "value": ".72s steps(2, end) infinite",
+        "purpose": "Communicates active processing in the primary action."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "980px"
+      },
+      {
+        "name": "phone",
+        "value": "700px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Starts local audio processing; signal yellow is reserved for the main action.",
+      "html": "<button class=\"ds-button-primary\" type=\"button\">开始降噪</button>",
+      "css": ".ds-button-primary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 39px; padding: 0 13px; border: 1px solid var(--ink); border-radius: 0; color: var(--ink); background: var(--signal); font: 750 11px/1 var(--body); cursor: pointer; transition: background-color .15s ease, color .15s ease, transform .15s ease; } .ds-button-primary:hover:not(:disabled) { transform: translateY(-1px); background: #c9ef1e; } .ds-button-primary:focus-visible { outline: 3px solid var(--vermilion); outline-offset: 3px; } .ds-button-primary:active:not(:disabled) { transform: translateY(0); } .ds-button-primary:disabled { border-color: #aab8b2; color: #526a75; background: #e6ece8; cursor: not-allowed; }"
+    },
+    {
+      "name": "Download Action",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Offers the generated WAV as a secondary action.",
+      "html": "<a class=\"ds-button-secondary\" href=\"#download\">下载 WAV <span aria-hidden=\"true\">↓</span></a>",
+      "css": ".ds-button-secondary { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 39px; padding: 0 13px; border: 1px solid var(--ink); border-radius: 0; color: var(--paper-bright); background: var(--ink); font: 750 11px/1 var(--body); text-decoration: none; transition: background-color .15s ease, color .15s ease, transform .15s ease; } .ds-button-secondary:hover { transform: translateY(-1px); color: var(--ink); background: var(--signal); } .ds-button-secondary:focus-visible { outline: 3px solid var(--vermilion); outline-offset: 3px; } .ds-button-secondary:active { transform: translateY(0); }"
+    },
+    {
+      "name": "Top Navigation",
+      "kind": "nav",
+      "refersTo": "navigation-link",
+      "description": "Keeps the workbench, method and report destinations in the dark header.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"主导航\"><a class=\"ds-nav-link ds-is-current\" href=\"#workspace\">降噪工作台</a><a class=\"ds-nav-link\" href=\"#method\">处理原理</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; gap: 24px; min-height: 44px; padding: 0 12px; background: var(--ink); } .ds-nav-link { display: inline-flex; align-items: center; min-height: 44px; border-bottom: 2px solid transparent; padding: 0 4px; color: #d3dddb; font: 400 13px/1.65 var(--body); text-decoration: none; transition: color .18s ease, border-color .18s ease; } .ds-nav-link:hover, .ds-nav-link.ds-is-current { border-color: var(--signal); color: var(--white); } .ds-nav-link:focus-visible { outline: 3px solid var(--vermilion); outline-offset: 2px; }"
+    },
+    {
+      "name": "Audio Intake",
+      "kind": "input",
+      "refersTo": "upload-target",
+      "description": "A dashed paper target that supports a local file-picker action.",
+      "html": "<label class=\"ds-dropzone\"><span class=\"ds-drop-symbol\" aria-hidden=\"true\">↑</span><span class=\"ds-drop-copy\"><strong>选择音频或拖放至此</strong><small>音频文件只在当前浏览器中处理</small></span><input class=\"ds-file-input\" type=\"file\" accept=\"audio/*\"></label>",
+      "css": ".ds-dropzone { position: relative; display: flex; align-items: center; gap: 15px; min-height: 117px; padding: 17px; border: 1px dashed #829791; background: #f8faf8; cursor: pointer; transition: background-color .18s ease, border-color .18s ease; } .ds-dropzone:hover { border-color: var(--ink); background: #f0f5d9; } .ds-file-input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); clip-path: inset(50%); white-space: nowrap; } .ds-dropzone:focus-within { outline: 3px solid var(--vermilion); outline-offset: 3px; } .ds-drop-symbol { display: grid; flex: 0 0 42px; width: 42px; height: 42px; place-items: center; color: var(--ink); background: var(--signal); font: 700 22px/1 var(--body); } .ds-drop-copy { display: grid; gap: 4px; color: var(--ink); font: 400 13px/1.45 var(--body); } .ds-drop-copy small { color: #526a75; font-size: 10px; }"
+    },
+    {
+      "name": "Selected Preset",
+      "kind": "chip",
+      "refersTo": "preset-selected",
+      "description": "Shows the chosen noise-cleanup profile as a compact signal-yellow option.",
+      "html": "<label class=\"ds-preset\"><input class=\"ds-preset-input\" type=\"radio\" name=\"cleanup-profile\" checked><span class=\"ds-preset-box\"><span class=\"ds-preset-icon\" aria-hidden=\"true\">≋</span><strong>稳定底噪</strong><small>风扇 · 空调</small></span></label>",
+      "css": ".ds-preset { position: relative; display: inline-block; cursor: pointer; } .ds-preset-input { position: absolute; width: 1px; height: 1px; opacity: 0; } .ds-preset-box { display: grid; min-width: 108px; min-height: 72px; align-content: start; gap: 1px; padding: 7px 6px 6px; border: 1px solid #aebdb6; background: #fbfcf9; color: var(--ink); font: 400 9px/1.35 var(--body); transition: background-color .15s ease, border-color .15s ease; } .ds-preset:hover .ds-preset-box { border-color: var(--ink); } .ds-preset-input:checked + .ds-preset-box { border-color: var(--ink); background: var(--signal); } .ds-preset-input:focus-visible + .ds-preset-box { outline: 3px solid var(--vermilion); outline-offset: 3px; } .ds-preset-icon { color: #486b5c; font-size: 17px; line-height: 1.2; } .ds-preset-box strong { font-weight: 700; } .ds-preset-box small { color: #5b7079; font-size: 8px; }"
+    },
+    {
+      "name": "Observation Rail",
+      "kind": "custom",
+      "refersTo": "stage-rail",
+      "description": "Turns the upload, setup and comparison sequence into a compact field checklist.",
+      "html": "<ol class=\"ds-observation-rail\"><li class=\"ds-rail-item ds-is-done\"><span class=\"ds-rail-number\">01</span><span><strong>录入声音</strong><small>选择本地音频</small></span></li><li class=\"ds-rail-item ds-is-current\"><span class=\"ds-rail-number\">02</span><span><strong>设置清理</strong><small>决定处理强度</small></span></li><li class=\"ds-rail-item\"><span class=\"ds-rail-number\">03</span><span><strong>对照试听</strong><small>保存处理结果</small></span></li></ol>",
+      "css": ".ds-observation-rail { display: grid; gap: 0; margin: 0; padding: 8px 12px; background: var(--ink); color: #d1dcd8; list-style: none; } .ds-rail-item { display: flex; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #486071; font: 400 11px/1.4 var(--body); } .ds-rail-item:last-child { border-bottom: 0; } .ds-rail-item > span:last-child { display: grid; gap: 2px; } .ds-rail-item strong { color: #d1dcd8; font-size: 11px; } .ds-rail-item small { color: #9eafb0; font-size: 9px; } .ds-rail-number { display: grid; width: 27px; height: 27px; place-items: center; border: 1px solid #718690; color: #b6c4c0; font: 400 10px/1 var(--mono); } .ds-rail-item.ds-is-current .ds-rail-number { border-color: var(--signal); color: var(--ink); background: var(--signal); } .ds-rail-item.ds-is-done .ds-rail-number { color: var(--signal); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Environmental Soundwalk Sheet",
+    "overview": "The interface treats an audio-cleanup session like a field observation that can be replayed and checked. Cool survey paper carries the work surface; a deep-ink rail records the sequence; ruled lines, compact specimen labels and small state marks make the process legible without dressing it up as a generic analytics dashboard.\n\nThe tone is direct and instructional. The visual system gives the actual file and the two listening states the most room, while metadata stays compact and measured. Motion is reserved for processing feedback and small control responses; reduced-motion preferences are respected. Waveforms are drawn from the selected audio, never supplied as invented proof.",
+    "keyCharacteristics": [
+      "Field-sheet structure with a dark observation rail and ruled recording surface.",
+      "Signal yellow marks the current step, selected preset and primary action.",
+      "Vermilion marks caution and stamped course-prototype details.",
+      "Square geometry and clear type hierarchy keep the tool practical."
+    ],
+    "rules": [
+      {
+        "name": "The Signal Mark Rule",
+        "body": "Yellow signals an actionable or selected state; do not scatter it as decoration.",
+        "section": "colors"
+      },
+      {
+        "name": "The Label-As-Measurement Rule",
+        "body": "Keep monospaced type on short identifiers and measurements; use the system sans for explanations and actions.",
+        "section": "typography"
+      },
+      {
+        "name": "The Intake-First Rule",
+        "body": "Keep file selection and the next required setup visible before explanatory material; do not make a visitor search for the first action.",
+        "section": "layout"
+      },
+      {
+        "name": "The One-Lift Rule",
+        "body": "Use the offset shadow to lift the complete sheet, not to turn individual controls into floating cards.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep signal yellow tied to action or selection.",
+      "Do use the observation rail to clarify the next step.",
+      "Do keep source and processed audio distinguishable and independently playable.",
+      "Do preserve a visible focus outline and the reduced-motion behavior."
+    ],
+    "donts": [
+      "Don't claim a measured denoising percentage from the waveform or preset.",
+      "Don't label the current filter and level-gate implementation as trained-AI inference.",
+      "Don't replace the field sheet with a grid of identical icon cards.",
+      "Don't use decorative blur or glow in place of the ruled paper and offset sheet."
+    ]
+  }
+}

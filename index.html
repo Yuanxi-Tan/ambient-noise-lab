@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#102b3f">
+    <meta name="description" content="在浏览器本地体验环境录音降噪，比较处理前后的声音，并了解简单数字信号处理的原理。">
+    <title>声迹实验室 · 环境声场观察单</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <!--
+      THESIS: A denoising run is an inspectable field observation, not a black-box AI button.
+      OWN-WORLD: Cool survey paper, deep ink, high-visibility yellow, vermilion stamps, ruled measurements and punched state marks.
+      STORY: Choose a local recording, preview it, set a cleanup profile, process, compare both versions, and export.
+      FIRST VIEWPORT: On desktop, the observation rail and sheet keep file intake, settings and the conditional process action together; comparison follows directly below. Mobile stacks the same steps.
+      FORM: Environmental soundwalk field record, candidate 7 of the grounded list; seed 56ecf855; preselect-and-process staging adapted from the pipe-organ registration input.
+    -->
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="声迹实验室首页">
+        <span class="brand-mark" aria-hidden="true">声</span>
+        <span class="brand-copy">
+          <strong>声迹实验室</strong>
+          <small>AI × 环境声场 / 课程演示原型</small>
+        </span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a class="nav-link is-current" href="#workspace">降噪工作台</a>
+        <a class="nav-link" href="#method">处理原理</a>
+        <a class="nav-link" href="创意报告.md">创意报告 <span aria-hidden="true">↗</span></a>
+      </nav>
+      <span class="local-status"><span aria-hidden="true"></span>仅本地处理</span>
+    </header>
+
+    <main id="main-content">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="field-label"><span class="registration-dot" aria-hidden="true"></span>人工智能 + 环境声音 · 可解释基线</p>
+          <h1 id="page-title">听见声音，<br><em>也听见环境。</em></h1>
+          <p class="intro-summary">放入一段录音，试听浏览器里的轻量降噪。先用可解释的传统信号处理建立基线，再讨论何时该引入经过验证的 AI 模型。原音不会离开你的设备。</p>
+        </div>
+        <div class="intro-note" aria-label="演示信息">
+          <span class="note-stamp">课程原型</span>
+          <p>环境声音值得被记录。<br>建立可信基线，再谈模型。</p>
+          <span class="note-coordinate">LOCAL · 00° / 00°</span>
+        </div>
+      </section>
+
+      <section class="workspace" id="workspace" aria-label="音频降噪工作台">
+        <aside class="stage-rail" aria-label="处理流程">
+          <div class="rail-heading">
+            <span>观察流程</span>
+            <span class="rail-cross" aria-hidden="true">✳</span>
+          </div>
+          <ol class="stage-list">
+            <li class="stage-item is-active" data-step="1">
+              <span class="stage-mark" aria-hidden="true">01</span>
+              <span><strong>录入声音</strong><small>选择本地音频</small></span>
+            </li>
+            <li class="stage-item" data-step="2">
+              <span class="stage-mark" aria-hidden="true">02</span>
+              <span><strong>设置清理</strong><small>决定处理强度</small></span>
+            </li>
+            <li class="stage-item" data-step="3">
+              <span class="stage-mark" aria-hidden="true">03</span>
+              <span><strong>对照试听</strong><small>保存处理结果</small></span>
+            </li>
+          </ol>
+          <div class="rail-foot">
+            <span class="rail-foot-mark" aria-hidden="true">◎</span>
+            <p>你的音频只在<br>当前浏览器里工作。</p>
+          </div>
+        </aside>
+
+        <div class="field-sheet">
+          <div class="sheet-topline">
+            <span class="sheet-index">记录号 <b>SF—001</b></span>
+            <span class="sheet-date">声音清理练习 <span aria-hidden="true">/</span> 浏览器端</span>
+            <span class="sheet-seal"><span aria-hidden="true">●</span> 无需上传</span>
+          </div>
+
+          <div class="sheet-grid">
+            <section class="record-section upload-section" aria-labelledby="upload-title">
+              <div class="section-heading">
+                <div>
+                  <span class="section-kicker">采样来源 <span>INPUT / A</span></span>
+                  <h2 id="upload-title">放入一段声音</h2>
+                </div>
+                <span class="section-number" aria-hidden="true">A</span>
+              </div>
+
+              <label class="drop-zone" id="drop-zone" for="audio-file">
+                <input id="audio-file" type="file" accept="audio/*,.wav,.mp3,.m4a,.aac,.ogg,.webm">
+                <span class="drop-symbol" aria-hidden="true">
+                  <svg viewBox="0 0 48 48" focusable="false">
+                    <path d="M24 33V7m0 0L14 17M24 7l10 10M8 29v11h32V29" />
+                  </svg>
+                </span>
+                <span class="drop-copy">
+                  <strong>选择音频，或拖到这里</strong>
+                  <span>支持 WAV、MP3、M4A、OGG 等浏览器可解码的格式</span>
+                  <span class="drop-limit">建议 30 秒以内 · 最大 15 MB</span>
+                </span>
+                <span class="choose-button">浏览文件 <span aria-hidden="true">↗</span></span>
+              </label>
+
+              <div class="file-readout" id="file-readout" hidden>
+                <div class="file-icon" aria-hidden="true">♫</div>
+                <div class="file-info">
+                  <strong id="file-name">未选择文件</strong>
+                  <span id="file-meta">等待读取</span>
+                </div>
+                <button class="text-button" id="remove-file" type="button" aria-label="移除音频">移除 <span aria-hidden="true">×</span></button>
+              </div>
+              <p class="field-help">建议选择包含稳定背景声的短录音，例如风扇、空调或远处交通声。请勿上传他人隐私录音。</p>
+            </section>
+
+            <section class="record-section settings-section" aria-labelledby="settings-title">
+              <div class="section-heading">
+                <div>
+                  <span class="section-kicker">处理预设 <span>SETTINGS / B</span></span>
+                  <h2 id="settings-title">先设定，再处理</h2>
+                </div>
+                <span class="section-number" aria-hidden="true">B</span>
+              </div>
+
+              <fieldset class="preset-field">
+                <legend>背景声特征 <span>选择更接近的一项</span></legend>
+                <div class="preset-options">
+                  <label class="preset-option">
+                    <input type="radio" name="profile" value="steady" checked>
+                    <span class="preset-box"><span class="preset-icon" aria-hidden="true">≋</span><strong>稳定底噪</strong><small>风扇 · 空调</small></span>
+                  </label>
+                  <label class="preset-option">
+                    <input type="radio" name="profile" value="rumble">
+                    <span class="preset-box"><span class="preset-icon" aria-hidden="true">⌁</span><strong>低频轰鸣</strong><small>交通 · 震动</small></span>
+                  </label>
+                  <label class="preset-option">
+                    <input type="radio" name="profile" value="light">
+                    <span class="preset-box"><span class="preset-icon" aria-hidden="true">∿</span><strong>轻度清理</strong><small>保留更多细节</small></span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="strength-control">
+                <div class="strength-label">
+                  <label for="strength">处理强度</label>
+                  <output id="strength-value" for="strength">55%</output>
+                </div>
+                <input id="strength" type="range" min="15" max="85" value="55">
+                <div class="range-ends"><span>保留细节</span><span>抑制更多背景声</span></div>
+              </div>
+
+              <div class="method-note">
+                <span class="method-mark" aria-hidden="true">i</span>
+                <p>本原型用高通滤波与音量门限减弱低频、较轻的持续声音。突发噪声和人声重叠时效果有限，调高强度也可能损失细节。</p>
+              </div>
+            </section>
+          </div>
+
+          <section class="record-section listen-section" aria-labelledby="listen-title">
+            <div class="section-heading listen-heading">
+              <div>
+                <span class="section-kicker">前后对照 <span>LISTEN / C</span></span>
+                <h2 id="listen-title">同一段声音，两种听法。</h2>
+              </div>
+              <span class="compare-stamp" id="compare-stamp">等待处理</span>
+            </div>
+
+            <div class="audio-grid">
+              <article class="audio-lane">
+                <div class="lane-heading">
+                  <span class="lane-code">A / 原始</span>
+                  <span class="lane-duration" id="original-duration">—:—</span>
+                </div>
+                <canvas class="waveform" id="original-wave" aria-label="原始音频波形图"></canvas>
+                <audio id="original-player" controls preload="metadata" aria-label="试听原始音频" hidden></audio>
+                <p class="lane-caption">原始录音 <span>保留环境声音原貌</span></p>
+              </article>
+              <article class="audio-lane processed-lane">
+                <div class="lane-heading">
+                  <span class="lane-code">B / 处理后</span>
+                  <span class="lane-duration" id="processed-duration">—:—</span>
+                </div>
+                <canvas class="waveform" id="processed-wave" aria-label="处理后音频波形图"></canvas>
+                <div class="audio-placeholder" id="processed-placeholder">
+                  <span aria-hidden="true">◌</span>选择文件并开始处理，结果将在这里出现
+                </div>
+                <audio id="processed-player" controls preload="metadata" aria-label="试听处理后的音频" hidden></audio>
+                <p class="lane-caption">清理后 <span id="processed-caption">等待本地处理</span></p>
+              </article>
+            </div>
+
+            <div class="action-row">
+              <p class="process-status" id="process-status" role="status" aria-live="polite">选择音频后即可开始。处理过程不会上传文件。</p>
+              <div class="action-buttons">
+                <button class="process-button" id="process-button" type="button" disabled>
+                  <span class="process-icon" aria-hidden="true">✳</span>
+                  <span id="process-button-label">开始降噪</span>
+                  <span aria-hidden="true">↗</span>
+                </button>
+                <a class="download-button is-disabled" id="download-button" href="#" download="声迹实验室-处理后.wav" aria-disabled="true" tabindex="-1">下载 WAV <span aria-hidden="true">↓</span></a>
+              </div>
+            </div>
+          </section>
+
+          <div class="sheet-footer">
+            <span>实验记录 · 声音处理结果取决于录音与参数</span>
+            <span>LOCAL SIGNAL PROCESSING <b>✓</b></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="method-section" id="method" aria-labelledby="method-title">
+        <div class="method-heading">
+          <p class="field-label">把工具讲明白</p>
+          <h2 id="method-title">从可解释基线，走向负责任的 AI。</h2>
+          <p>先观察基础算法怎样改变声音，再用证据判断是否需要更复杂的模型。</p>
+        </div>
+        <div class="method-steps">
+          <article class="method-step">
+            <span class="step-glyph" aria-hidden="true">↗</span>
+            <h3>读入波形</h3>
+            <p>浏览器把音频解码为一组随时间变化的采样点，文件仍留在本地。</p>
+          </article>
+          <article class="method-step">
+            <span class="step-glyph" aria-hidden="true">⌁</span>
+            <h3>减弱低频</h3>
+            <p>高通滤波器降低截止频率以下的能量，可减轻部分低频轰鸣。</p>
+          </article>
+          <article class="method-step">
+            <span class="step-glyph" aria-hidden="true">≋</span>
+            <h3>压低轻声</h3>
+            <p>短时音量低于门限时适度衰减，减少持续底噪；声音重叠时不会智能分离。</p>
+          </article>
+          <article class="method-step">
+            <span class="step-glyph" aria-hidden="true">⇄</span>
+            <h3>对照再判断</h3>
+            <p>用耳朵比较原音和结果。它不提供虚构的“AI 准确率”或降噪百分比。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="truth-strip" aria-label="能力边界">
+        <span class="truth-symbol" aria-hidden="true">!</span>
+        <p><strong>这不是训练好的 AI 模型。</strong>当前网页使用浏览器 Web Audio API 和基础数字信号处理进行演示。它适合观察简单、持续的背景声变化，不保证恢复被噪声盖住的人声。</p>
+        <a href="创意报告.md">阅读项目创意报告 <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <a class="footer-brand" href="#">声迹实验室 <span>·</span> 环境声场观察单</a>
+      <p>一份面向课堂演示的本地音频处理原型 <span aria-hidden="true">/</span> 不上传、不留存</p>
+      <a href="#main-content" class="back-top">回到顶部 ↑</a>
+    </footer>
+  </body>
+</html>
